@@ -1,4 +1,4 @@
-name: Compilar APK Android (HYBRID 24)
+name: Compilar APK Android (hybrid-24)
 
 on:
   push:
