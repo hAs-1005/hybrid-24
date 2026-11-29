@@ -1,7 +1,7 @@
 name: Compilar APK Android (hybrid-24)
 
 on:
-  push:
+push:
     branches: [ main, master ]
   workflow_dispatch:
 
