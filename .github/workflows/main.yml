@@ -1,9 +1,9 @@
-name: Compilar APK Android (hybrid-24)
+name: Compilar APK Android (HYBRID 24)
 
- on:
-   push:
+on:
+  push:
     branches: [ main, master ]
-    workflow_dispatch:
+  workflow_dispatch:
 
 jobs:
   build-apk:
